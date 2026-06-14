@@ -1,0 +1,6 @@
+{
+  "name": "Accounting and Portfolio Tracker",
+  "description": "A sleek, clean, and mobile-responsive accounting and portfolio tracker with customized charts and LocalStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
